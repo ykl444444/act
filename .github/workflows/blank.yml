@@ -56,4 +56,4 @@ jobs:
       - name: waiting
         run: |
           echo "enter sleep"
-          sleep 3600
+          sleep 600
